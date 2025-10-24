@@ -1,23 +1,13 @@
-# Bootcamp Microsoft AI for Tech – Criando Prompts Inteligentes
+# Bootcamp Microsoft AI for Tech – Criando IA para sistema integrado.
 
-# Guia de Engenharia de Prompt e Criação de Agente Personalizado
-
-## 1. Introdução à Engenharia de Prompt
-
-Engenharia de prompt é a prática de projetar comandos eficazes para interagir com modelos de IA, garantindo respostas precisas e úteis. Um bom prompt pode otimizar a qualidade da resposta e tornar a interação mais eficiente.
-
-### 1.1 O que é um Prompt?
-
-Um prompt é a entrada que damos para um modelo de IA, como uma pergunta ou um comando. A maneira como estruturamos essa entrada afeta diretamente a qualidade da resposta.
-
-### 1.2 Princípios de um Bom Prompt
+### 1 Princípios de um Bom Prompt
 
 - **Seja claro e específico**: Evite ambiguidades.
 - **Forneça contexto**: Dê informações relevantes.
 - **Use exemplos**: Demonstre o que espera como resposta.
 - **Defina o formato da saída**: Indique se quer uma lista, um parágrafo ou código.
 
-### 1.3 Exemplos de Bons e Maus Prompts
+### 1.2 Exemplos de Bons e Maus Prompts
 
 #### Exemplo Ruim:
 
