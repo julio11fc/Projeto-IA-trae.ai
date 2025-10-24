@@ -1,4 +1,4 @@
-# Bootcamp Microsoft AI for Tech – Criando IA para sistema integrado.
+Criando IA para sistema integrado.
 
 ### 1 Princípios de um Bom Prompt
 
